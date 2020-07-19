@@ -2,11 +2,11 @@ A few years ago, I promised myself that every year I would contribute to an open
 
 Our goal was, from the very beginning, to create a version based mostly on components that can be purchased on the Romanian market. In the end, investing two weeks of vacation and less than 1000 Euros, a superb mix came out with:
 
-- Amphenol NovaSensor NPA-730 [link](https://www.amphenol-sensors.com/en/novasensor/pressure-sensors/3161-npa-series)
 - Arduino Mega 2560 [link](https://store.arduino.cc/arduino-mega-2560-rev3)
 - custom PCB [link](https://www.allpcb.com/)
 - Motor Gobilda [link](https://www.gobilda.com/5202-series-yellow-jacket-planetary-gear-motor-188-1-ratio-30-rpm-3-3-5v-encoder/)
 - BasicMicro motor driver [link](https://www.basicmicro.com/Roboclaw-Solo-30A-34VDC-Motor-Controller_p_44.html)
+- differential pressure sensor Amphenol NovaSensor NPA-730 [link](https://www.amphenol-sensors.com/en/novasensor/pressure-sensors/3161-npa-series)
 - Intersurgical Bag-Valve-Mask (BVM) resuscitators [link](https://www.intersurgical.com/products/anaesthesia/bvm-resuscitators)
 - ITEM profiles [link](https://product.item24.de/en/products/product-catalogue/productdetails/products/line-8-construction-profiles-1001042794/profile-8-120×40-natural-41629/)
 - Brico Depot hardware components [link](https://www.bricodepot.ro/)
