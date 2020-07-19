@@ -3,6 +3,8 @@ A few years ago, I promised myself that every year I would contribute to an open
 Our goal was, from the very beginning, to create a version based mostly on components that can be purchased on the Romanian market. In the end, investing two weeks of vacation and less than 1000 Euros, a superb mix came out with:
 
 - Arduino Mega 2560 [link](https://store.arduino.cc/arduino-mega-2560-rev3)
+- metal laser cutting
+- 3D printing
 - custom PCB [link](https://www.allpcb.com/)
 - Motor Gobilda [link](https://www.gobilda.com/5202-series-yellow-jacket-planetary-gear-motor-188-1-ratio-30-rpm-3-3-5v-encoder/)
 - BasicMicro motor driver [link](https://www.basicmicro.com/Roboclaw-Solo-30A-34VDC-Motor-Controller_p_44.html)
@@ -13,3 +15,4 @@ Our goal was, from the very beginning, to create a version based mostly on compo
 - Electronic parts purchased from Conex Electronic [link](https://www.conexelectronic.ro/)
 - IKEA box [link](https://www.ikea.com/ro/ro/p/samla-cutie-transparent-30102974/)
 - C++ code [link](https://github.com/matei-tm/e-vent/tree/gobilda_novasensor_rework)
+
